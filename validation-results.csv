@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,[],[],PASS,[]
+T02,Empty input,['Dataset is empty'],['Dataset is empty'],PASS,['Dataset is empty']
+T03,Invalid churn value,['Invalid churn value found'],['Invalid churn value found'],PASS,['Invalid churn value found']
+T04,Customer overlap between train and test,0,0,PASS,0
+T05,Matching processed feature counts,6,6,PASS,6
+T06,Prediction count matches test records,40,40,PASS,40
